@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Help Emma Victtoria Beat Leukemia</title>
+<style>
+body { font-family: Arial, sans-serif; background-color: #f8f6ff; margin:0; padding:0; text-align:center; }
+.container { padding:20px; max-width:700px; margin:auto; }
+button { margin:5px; padding:10px 18px; font-size:16px; border:none; border-radius:6px; cursor:pointer; }
+#header { background:#5a2ea8; padding:20px; color:white; }
+#donate-btn { display:block; background-color:#ffd600; color:#4a148c; font-size:24px; font-weight:bold; padding:20px; border-radius:12px; text-decoration:none; margin:35px auto; max-width:340px; box-shadow:0 4px 10px rgba(0,0,0,0.2); }
+</style>
+</head>
+<body>
+<div id="header">
+<button onclick="switchLanguage('en')">English 🇺🇸</button>
+<button onclick="switchLanguage('pt')">Português 🇧🇷</button>
+<p style="font-size:16px;margin-top:20px;font-weight:bold;">Campaign organized by Heberty Reis 💜</p>
+</div>
+
+<div class="container">
+<h1 class="lang en" style="color:#4a148c;">Help Emma Victtoria Beat Leukemia 🎗️</h1>
+<h1 class="lang pt" style="color:#4a148c; display:none;">Ajude Emma Victtoria a Vencer a Leucemia 🎗️</h1>
+
+<p class="lang en" style="color:#333; font-size:18px; line-height:1.6;">
+💛 Please, help us with any amount. I can no longer see my daughter suffering like this and being limited in so many ways... We are desperate. 💛<br><br>
+Emma Victtoria is only 10 years old and she is fighting leukemia. She is a strong and brave girl, but the treatment is extremely heavy.<br><br>
+We are facing very high expenses with her medications, medical exams, transportation to the hospital and even daily food needs. Everything has become too expensive and we can’t handle it alone anymore.<br><br>
+We already have some sponsors helping us start this campaign, but we are counting on you too. Any help can make a real difference.<br><br>
+🙏 Every donation is hope. You can be the miracle she needs right now.
+</p>
+
+<p class="lang pt" style="color:#333; font-size:18px; line-height:1.6; display:none;">
+💛 Por favor, nos ajude com qualquer quantia. Eu não aguento mais ver minha filha sofrer dessa forma... Está sendo muito difícil. 💛<br><br>
+Emma Victtoria tem apenas 10 anos e está lutando contra a leucemia. Ela é uma menina forte e corajosa, mas o tratamento é extremamente pesado.<br><br>
+Estamos enfrentando gastos muito altos com medicações, exames, transporte para o hospital e até com alimentação. Tudo ficou muito caro e não conseguimos mais arcar com tudo sozinhos.<br><br>
+Já conseguimos alguns patrocinadores para iniciar essa campanha, mas também contamos com você. Qualquer ajuda faz uma diferença enorme.<br><br>
+🙏 Cada doação é esperança. Você pode ser o milagre que ela precisa agora.
+</p>
+
+<a id="donate-btn" href="https://www.paypal.com/donate/?business=FQDB2FFWT8FNS&no_recurring=0&item_name=to+help+in+the+treatment+of+leukemia&currency_code=USD" target="_blank">
+DONATE NOW 🎗️
+</a>
+</div>
+
+<script>
+function switchLanguage(lang) {
+  document.querySelectorAll('.lang').forEach(el => {
+    el.style.display = el.classList.contains(lang) ? '' : 'none';
+  });
+}
+switchLanguage('en');
+</script>
+</body>
+</html>
